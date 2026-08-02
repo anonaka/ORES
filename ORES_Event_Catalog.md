@@ -94,7 +94,6 @@
 | `LINEOUT.START` | Lineout Start | ラインアウト開始 | Lineout sequence begins. |
 | `LINEOUT.WON` | Lineout Won | ラインアウト獲得 | Throwing team wins controlled possession. |
 | `LINEOUT.LOST` | Lineout Lost | ラインアウト喪失 | Throwing team fails to retain possession. |
-| `LINEOUT.STEAL` | Lineout Steal | ラインアウトスティール | Non-throwing team wins controlled possession. |
 
 ## Penalty and Free Kick
 
