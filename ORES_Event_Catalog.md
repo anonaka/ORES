@@ -1,4 +1,4 @@
-# ORES Event Catalog v0.3
+# ORES Event Catalog
 
 > Compact bilingual rugby event catalog.  
 > This version prioritizes consistency and removes redundant event types.

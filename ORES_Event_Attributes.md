@@ -1,4 +1,4 @@
-# ORES Event Attributes v0.1
+# ORES Event Attributes
 
 > Common attributes shared by all ORES events.
 
