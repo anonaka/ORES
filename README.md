@@ -17,10 +17,10 @@ ORES does not attempt to reproduce any proprietary commercial data specification
 
 ## Files
 
-- `ORES_Event_Catalog_v0.3.md`  
+- `ORES_Event_Catalog.md`  
   Bilingual catalog of core rugby events.
 
-- `ORES_Event_Attributes_v0.1.md`  
+- `ORES_Event_Attributes.md`  
   Common and event-specific attributes.
 
 ## Minimal Event Example
